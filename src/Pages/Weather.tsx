@@ -5,19 +5,12 @@ import {
   Sun,
   Cloud,
   CloudRain,
-  CloudSun,
   Moon,
   Wind,
   Droplets,
   Eye,
   Gauge,
-  Sunrise,
-  Sunset,
   Thermometer,
-  Navigation,
-  Sparkles,
-  CalendarDays,
-  Clock,
 } from 'lucide-react';
 import { useState, useEffect } from 'react';
 
