@@ -19,7 +19,12 @@ import {
   CalendarDays,
   Clock,
 } from 'lucide-react';
-import { useState, useEffect } 
+import { useState, useEffect } from 'react';
+
+
+
+interface WeatherData {
+  location: {
     name: string;
     country: string;
     localtime: string;
@@ -46,7 +51,7 @@ import { useState, useEffect }
 
 function WeatherApp() {
   const [input, setInput] = useState<string>('London');
-  const [data, setData] = useState<WeatherData | null>(null)
+  const [data, setData] = useState<WeatherData | null>(null);
   const fetchData = async (input: string) => {
     try {
       const result = await fetch(`https://api.weatherapi.com/v1/current.json?key=fece10d9c1254501b93115317253005&q=${input}`);
@@ -58,7 +63,7 @@ function WeatherApp() {
     } catch (error) {
       console.log(error)
     }
-  }
+  };
   useEffect(() => {
     fetchData('London');
   }, []);
